@@ -69,6 +69,12 @@ npm test
 No dependencies are installed, so there is no node_modules and nothing to
 audit. Everything uses the built-in fetch, fs and test runner.
 
+## Troubleshooting
+
+If every line says "error: fetch failed", the host may refuse HEAD requests;
+try --method GET. Slow origins may also need a larger --timeout than the
+default 8000 ms.
+
 ## Limitations
 
 Only the standard Cache-Control directives are read. CDN specific headers such
